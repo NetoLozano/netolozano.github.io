@@ -1,7 +1,7 @@
 # Ernesto Lozano González
 **IT Systems Manager | Technical Support | Infrastructure | Hospitality Technology**
 
-San Miguel de Allende, MX | ernesto.lozanog95@gmail.com | linkedin.com/in/ernesto-lozano-gonzalez
+San Miguel de Allende, MX | ernesto.lozanog95@gmail.com | linkedin.com/in/ernesto-lozano-gonzalez | 52 415-149-3013
 
 ---
 
@@ -57,10 +57,20 @@ IT professional with 6+ years managing end-to-end IT operations in hospitality a
 | Microsoft 365 tenant migration | 100+ users migrated from Rackspace with zero data loss |
 | Internal mobile applications (Angular/Ionic) | 2 apps deployed to Security and HR departments |
 | Active Directory domain build | Full AD + GPO environment built from scratch across multi-site organization |
+| Created a project of investment based on the international market using Claude Code |
+| Forked a project of Github (By Github/Santifer), a full job search command center with own skills, resumee and websites |
 
 ---
 
 ## Skills
+
+**L2 Application Support**: Escalation handling, root cause analysis, vendor coordination, incident resolution across PMS, POS, PBX, and network systems (6 years)
+
+**Coding & Debugging**: TypeScript, JavaScript — debugging via VS Code debugger, console logging, and error tracing; trial-and-error diagnosis in live environments (3 years)
+
+**Web Development Frameworks**: Laravel (API), Angular
+
+**UX/UI Frameworks**: Angular Material, Ionic, Bootstrap
 
 **Cloud & Identity:** Microsoft 365, Entra ID, Exchange Online, SharePoint, Teams, OneDrive
 
@@ -76,11 +86,17 @@ IT professional with 6+ years managing end-to-end IT operations in hospitality a
 
 **Hardware:** HP, Lenovo, Brother, Sharp, Cisco, Aruba, Oracle, Grandstream, Fortinet
 
-**Databases:** MariaDB, PostgreSQL, SQL Server Express
+**Database Knowledge**: Query writing, schema understanding, automated backup design, and reporting pipelines across MariaDB, PostgreSQL, and SQL Server Express (3 years)
 
 **Automation:** Microsoft Power Automate, Bash scripting
 
 **Ticketing:** ServiceNow, custom workflow systems (Power Automate)
+
+**Data Management:** Data entry, SQL databases (MariaDB, PostgreSQL, SQL Server Express), automated reporting pipelines, spreadsheets (Excel, Google Sheets), CRM/ERP data operations, attention to detail across high-volume structured data
+
+**AI**: Claude Code with Sonnet, Claude Design.
+
+**
 
 ---
 
