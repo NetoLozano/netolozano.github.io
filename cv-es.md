@@ -1,4 +1,4 @@
-# Ernesto Lozano González
+# Ernesto Lozano Gonzalez
 **Gerente de Sistemas TI | Soporte Técnico | Infraestructura | Tecnología Hotelera**
 
 San Miguel de Allende, GTO. MX | ernesto.lozanog95@gmail.com | linkedin.com/in/ernesto-lozano-gonzalez | +52 (415)-149-3013

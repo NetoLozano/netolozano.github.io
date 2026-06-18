@@ -1,574 +1,405 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ernesto Lozano González — IT Systems Manager</title>
-  
-  <style>
-    :root {
-      --bg: #0f1117;
-      --surface: #1a1d27;
-      --border: #2a2d3e;
-      --accent: #6c8ebf;
-      --accent2: #4fa3a5;
-      --text: #e2e8f0;
-      --muted: #8892a4;
-      --tag-bg: #1e2435;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ernesto Lozano Gonzalez - IT professional focused on technical support, systems administration, infrastructure, automation, and hospitality technology.">
+  <meta name="keywords" content="Technical Support Engineer, IT Support, Systems Administrator, Helpdesk, Active Directory, Microsoft 365, Entra ID, Exchange Online, SharePoint, FortiGate, Opera PMS, Micros Simphony, Angular, Ionic, Power Automate">
+  <title>Ernesto Lozano Gonzalez | IT Support & Systems Administrator</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ernesto Lozano Gonzalez",
+      "jobTitle": "IT Support Specialist and Systems Administrator",
+      "email": "mailto:ernesto.lozanog95@gmail.com",
+      "telephone": "+52-415-149-3013",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Miguel de Allende",
+        "addressRegion": "Guanajuato",
+        "addressCountry": "MX"
+      },
+      "url": "https://netolozano.github.io/",
+      "sameAs": [
+        "https://linkedin.com/in/ernesto-lozano-gonzalez",
+        "https://github.com/NetoLozano/"
+      ],
+      "knowsAbout": [
+        "Technical Support",
+        "IT Support",
+        "Systems Administration",
+        "Microsoft 365",
+        "Active Directory",
+        "FortiGate",
+        "Hospitality Technology",
+        "Angular",
+        "Ionic",
+        "Power Automate"
+      ]
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Segoe UI', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      font-size: 15px;
-    }
-
-    /* ── Header ── */
-    header {
-      background: linear-gradient(135deg, #111525 0%, #1a2035 100%);
-      border-bottom: 1px solid var(--border);
-      padding: 48px 24px 36px;
-      text-align: center;
-      position: relative;
-    }
-    header h1 {
-      font-size: clamp(1.8rem, 4vw, 2.8rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      background: linear-gradient(90deg, var(--accent), var(--accent2));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    header .title {
-      margin-top: 6px;
-      color: var(--muted);
-      font-size: 1rem;
-      font-weight: 400;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-    header .meta {
-      margin-top: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 16px;
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-    header .meta a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    header .meta a:hover { text-decoration: underline; }
-
-    /* ── Lang toggle ── */
-    .lang-toggle {
-      position: absolute;
-      top: 16px;
-      right: 20px;
-      display: flex;
-      gap: 6px;
-    }
-    .lang-btn {
-      background: var(--tag-bg);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 5px 14px;
-      border-radius: 20px;
-      cursor: pointer;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      transition: all 0.2s;
-    }
-    .lang-btn.active,
-    .lang-btn:hover {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-
-    /* ── Layout ── */
-    .container {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 24px 60px;
-      display: grid;
-      grid-template-columns: 1fr 300px;
-      gap: 32px;
-    }
-    @media (max-width: 720px) {
-      .container { grid-template-columns: 1fr; }
-    }
-
-    /* ── Sections ── */
-    section { margin-bottom: 36px; }
-    .section-title {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent2);
-      margin-bottom: 16px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    /* ── Summary ── */
-    .summary p {
-      color: #c8d0dc;
-      font-size: 0.95rem;
-    }
-
-    /* ── Experience ── */
-    .job { margin-bottom: 28px; }
-    .job-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 4px; }
-    .job-title { font-weight: 600; font-size: 1rem; color: var(--text); }
-    .job-company { color: var(--accent); font-size: 0.9rem; }
-    .job-period {
-      font-size: 0.78rem;
-      color: var(--muted);
-      background: var(--tag-bg);
-      border: 1px solid var(--border);
-      padding: 3px 10px;
-      border-radius: 12px;
-      white-space: nowrap;
-    }
-    .job ul {
-      margin-top: 10px;
-      padding-left: 18px;
-      color: #b0bac8;
-      font-size: 0.88rem;
-    }
-    .job ul li { margin-bottom: 5px; }
-
-    /* ── Projects table ── */
-    .projects-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-    .projects-table th {
-      text-align: left;
-      padding: 8px 12px;
-      background: var(--tag-bg);
-      color: var(--accent2);
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      border-bottom: 1px solid var(--border);
-    }
-    .projects-table td {
-      padding: 9px 12px;
-      border-bottom: 1px solid var(--border);
-      color: #b0bac8;
-      vertical-align: top;
-    }
-    .projects-table tr:last-child td { border-bottom: none; }
-    .projects-table td:first-child { color: var(--text); font-weight: 500; }
-
-    /* ── Sidebar ── */
-    .sidebar section { margin-bottom: 28px; }
-
-    /* ── Skills ── */
-    .skill-group { margin-bottom: 14px; }
-    .skill-group-label {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--accent);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-bottom: 6px;
-    }
-    .skill-tags { display: flex; flex-wrap: wrap; gap: 5px; }
-    .tag {
-      background: var(--tag-bg);
-      border: 1px solid var(--border);
-      color: #9ba8b8;
-      font-size: 0.75rem;
-      padding: 3px 9px;
-      border-radius: 10px;
-    }
-
-    /* ── Education ── */
-    .edu-degree { font-weight: 600; font-size: 0.9rem; }
-    .edu-school { color: var(--accent); font-size: 0.82rem; margin-top: 2px; }
-    .edu-period { color: var(--muted); font-size: 0.78rem; }
-    .edu-note { color: #8892a4; font-size: 0.8rem; margin-top: 4px; }
-
-    /* ── Languages ── */
-    .lang-item { display: flex; justify-content: space-between; font-size: 0.88rem; padding: 5px 0; border-bottom: 1px solid var(--border); }
-    .lang-item:last-child { border: none; }
-    .lang-level { color: var(--accent2); font-size: 0.78rem; font-weight: 600; }
-
-    /* ── Download ── */
-    .download-links { display: flex; flex-direction: column; gap: 8px; }
-    .dl-btn {
-      display: block;
-      text-align: center;
-      background: var(--tag-bg);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      padding: 9px 14px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-size: 0.82rem;
-      font-weight: 600;
-      transition: all 0.2s;
-    }
-    .dl-btn:hover {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-
-    /* ── Lang visibility ── */
-    [data-lang="es"] { display: none; }
-    body.lang-es [data-lang="en"] { display: none; }
-    body.lang-es [data-lang="es"] { display: block; }
-    body.lang-es .lang-item[data-lang="es"],
-    body.lang-es .tag[data-lang="es"],
-    body.lang-es td[data-lang="es"],
-    body.lang-es th[data-lang="es"] { display: table-cell; }
-    body.lang-es .lang-item[data-lang="en"],
-    body.lang-es .tag[data-lang="en"],
-    body.lang-es td[data-lang="en"],
-    body.lang-es th[data-lang="en"] { display: none; }
-  </style>
+  </script>
 </head>
-<body>
+<body class="lang-en">
+  <header class="site-header">
+    <nav class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Ernesto Lozano Gonzalez">
+        <span class="brand-mark">EL</span>
+        <span>Ernesto Lozano</span>
+      </a>
+      <div class="nav-actions">
+        <a href="#experience" class="nav-link lang-en">Experience</a>
+        <a href="#experience" class="nav-link lang-es">Experiencia</a>
+        <a href="#projects" class="nav-link lang-en">Projects</a>
+        <a href="#projects" class="nav-link lang-es">Proyectos</a>
+        <a href="#ats" class="nav-link">ATS</a>
+        <div class="language-switcher" aria-label="Language selector">
+          <button class="language-button active" type="button" data-set-lang="en">EN</button>
+          <button class="language-button" type="button" data-set-lang="es">ES</button>
+        </div>
+      </div>
+    </nav>
 
-<header>
-  <div class="lang-toggle">
-    <button class="lang-btn active" onclick="setLang('en')" id="btn-en">EN</button>
-    <button class="lang-btn" onclick="setLang('es')" id="btn-es">ES</button>
-  </div>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow lang-en">IT Support N1/N2 · Systems Administrator · Infrastructure</p>
+        <p class="eyebrow lang-es">Soporte TI N1/N2 · Administrador de Sistemas · Infraestructura</p>
+        <h1>Ernesto Lozano Gonzalez</h1>
+        <p class="hero-summary lang-en">
+          IT professional with 6+ years managing technical support, systems administration,
+          infrastructure, automation, and hospitality technology in live 24/7 business environments.
+        </p>
+        <p class="hero-summary lang-es">
+          Profesional de TI con más de 6 años gestionando soporte técnico, administración de sistemas,
+          infraestructura, automatización y tecnología hotelera en entornos operativos 24/7.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary lang-en" href="mailto:ernesto.lozanog95@gmail.com">Contact me</a>
+          <a class="button primary lang-es" href="mailto:ernesto.lozanog95@gmail.com">Contactarme</a>
+          <a class="button secondary lang-en" href="cv-ernesto-lozano-en-2026-05-04.pdf" download>Download CV</a>
+          <a class="button secondary lang-es" href="cv-ernesto-lozano-es-2026-05-04.pdf" download>Descargar CV</a>
+          <button class="button ghost lang-en" type="button" data-print>Print / PDF</button>
+          <button class="button ghost lang-es" type="button" data-print>Imprimir / PDF</button>
+        </div>
+      </div>
 
-  <h1>Ernesto Lozano Gonzalez</h1>
-  <div class="title" data-lang="en">IT Systems Manager · Infrastructure · Hospitality Technology</div>
-  <div class="title" data-lang="es">Gerente de Sistemas TI · Infraestructura · Tecnología Hotelera</div>
-  <div class="meta">
-    <span>📍 San Miguel de Allende, MX</span>
-    <a href="mailto:ernesto.lozanog95@gmail.com"><i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);"></i> ernesto.lozanog95@gmail.com</a>
-    <a href="https://linkedin.com/in/ernesto-lozano-gonzalez" target="_blank"><span class="fa-brands fa-linkedin-in fa-sm" style="color: rgb(255, 255, 255);"> </span> Ernesto Lozano Gonzalez | Linkedin</a>
-    <a href="https://api.whatsapp.com/send?phone=5214151493013&text=%C2%A1Hola!%20Estoy%20interesado(a)%20en%20tu%20perfil." target="_blank"><i class="fa-brands fa-whatsapp" style="color: rgb(255, 255, 255);"></i> WhatsApp</a>
-  </div>
-</header>
+      <aside class="profile-panel" aria-label="Profile details">
+        <dl>
+          <div>
+            <dt class="lang-en">Location</dt>
+            <dt class="lang-es">Ubicación</dt>
+            <dd>San Miguel de Allende, GTO</dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:ernesto.lozanog95@gmail.com">ernesto.lozanog95@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd><a href="https://linkedin.com/in/ernesto-lozano-gonzalez" target="_blank" rel="noreferrer">ernesto-lozano-gonzalez</a></dd>
+          </div>
+          <div>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/NetoLozano/" target="_blank" rel="noreferrer">github.com/NetoLozano</a></dd>
+          </div>
+          <div>
+            <dt>WhatsApp</dt>
+            <dd><a href="https://api.whatsapp.com/send?phone=5214151493013&text=Hola%2C%20estoy%20interesado%20en%20tu%20perfil." target="_blank" rel="noreferrer">+52 415 149 3013</a></dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+  </header>
 
-<div class="container">
-  <!-- ── Main column ── -->
   <main>
-
-    <!-- Summary -->
-    <section class="summary">
-      <div class="section-title" data-lang="en">Professional Summary</div>
-      <div class="section-title" data-lang="es">Resumen Profesional</div>
-      <p data-lang="en">IT professional with 6+ years managing end-to-end IT operations in hospitality and multi-site service environments. Hands-on experience with Windows environments, technical support, infrastructure automation and optimization — a stack most IT candidates have never touched. Bilingual (Spanish native, English C1). Track record of maintaining 95%+ system uptime, automating manual workflows, and managing 10+ vendor relationships in 24/7 business environments where downtime has direct revenue impact.</p>
-      <p data-lang="es">Profesional de TI con más de 6 años gestionando operaciones de TI de extremo a extremo en entornos hoteleros y de servicios multi-sitio. Experiencia práctica en entornos Windows, soporte técnico, automatización y optimización de infraestructura. Bilingüe (español nativo, inglés C1). Historial de disponibilidad superior al 95%, automatización de flujos de trabajo manuales y gestión de más de 10 relaciones con proveedores en entornos 24/7 donde el tiempo de inactividad tiene impacto directo en los ingresos.</p>
-    </section>
-
-    <!-- Experience -->
-    <section>
-      <div class="section-title" data-lang="en">Work Experience</div>
-      <div class="section-title" data-lang="es">Experiencia Laboral</div>
-
-      <!-- Job 1 -->
-      <div class="job">
-        <div class="job-header">
-          <div>
-            <div class="job-title" data-lang="en">IT Systems Manager</div>
-            <div class="job-title" data-lang="es">Gerente de Sistemas TI</div>
-            <div class="job-company">Numu Boutique Hotel (Tesseract Capital)</div>
-          </div>
-          <div class="job-period" data-lang="en">May 2025 – Mar 2026</div>
-          <div class="job-period" data-lang="es">May 2025 – Mar 2026</div>
-        </div>
-        <ul data-lang="en">
-          <li>Managed complete IT stack (Opera PMS, Micros Simphony, Avaya PBX, FortiGate, network infrastructure) for 30-user property</li>
-          <li>Maintained 95% availability across all hotel systems (PMS, POS, PBX, surveillance, access control)</li>
-          <li>Built Active Directory domain from scratch with full GPO policy framework</li>
-          <li>Resolved ~150 support tickets/month across all systems and departments</li>
-          <li>Managed 10 vendor relationships and associated SLAs</li>
-          <li>Built IT processes, runbooks, and documentation from scratch — greenfield deployment</li>
-          <li>Secured network perimeter with FortiGate firewall; deployed Grandstream VoIP infrastructure</li>
-        </ul>
-        <ul data-lang="es">
-          <li>Gestioné el stack completo de TI (Opera PMS, Micros Simphony, Avaya PBX, FortiGate, red) para propiedad de 30 usuarios</li>
-          <li>Mantuve 95% de disponibilidad en todos los sistemas del hotel (PMS, POS, PBX, videovigilancia, control de acceso)</li>
-          <li>Construí dominio Active Directory desde cero con marco completo de políticas GPO</li>
-          <li>Resolví ~150 tickets de soporte/mes en todos los sistemas y departamentos</li>
-          <li>Gestioné 10 relaciones con proveedores y SLAs asociados</li>
-          <li>Construí procesos de TI, runbooks y documentación desde cero — despliegue greenfield</li>
-          <li>Aseguré perímetro de red con FortiGate; desplegué infraestructura VoIP con Grandstream</li>
-        </ul>
+    <section class="section section-grid" aria-labelledby="summary-title">
+      <div>
+        <p class="section-kicker lang-en">Profile</p>
+        <p class="section-kicker lang-es">Perfil</p>
+        <h2 id="summary-title" class="lang-en">Business-aware technical support and infrastructure leadership.</h2>
+        <h2 class="lang-es">Soporte técnico e infraestructura con enfoque operativo.</h2>
       </div>
-
-      <!-- Job 2 -->
-      <div class="job">
-        <div class="job-header">
-          <div>
-            <div class="job-title" data-lang="en">Head of IT</div>
-            <div class="job-title" data-lang="es">Jefe de TI</div>
-            <div class="job-company">Levain &amp; Co</div>
-          </div>
-          <div class="job-period" data-lang="en">Jun 2024 – May 2025</div>
-          <div class="job-period" data-lang="es">Jun 2024 – May 2025</div>
-        </div>
-        <ul data-lang="en">
-          <li>Migrated 100+ users from Rackspace to Microsoft 365 (Exchange Online, SharePoint, Teams, Entra ID) with zero data loss</li>
-          <li>Built SharePoint sites for each department and business site (5 departments, 6 business sites)</li>
-          <li>Designed and presented proposals for innovation and improvement of company systems and processes</li>
-          <li>Built a Maintenance Plan for Equipment and Systems across all hotels</li>
-          <li>Managed complete IT stack (Opera PMS, Micros Simphony, Avaya PBX, FortiGate, network infrastructure)</li>
-        </ul>
-        <ul data-lang="es">
-          <li>Migré más de 100 usuarios de Rackspace a Microsoft 365 (Exchange Online, SharePoint, Teams, Entra ID) con cero pérdida de datos</li>
-          <li>Construí sitios de SharePoint para cada departamento y sitio de negocio (5 departamentos, 6 sitios)</li>
-          <li>Diseñé y presenté propuestas de innovación y mejora de sistemas y procesos de la empresa</li>
-          <li>Construí Plan de Mantenimiento de Equipos y Sistemas para todos los hoteles</li>
-          <li>Gestioné el stack completo de TI (Opera PMS, Micros Simphony, Avaya PBX, FortiGate, red)</li>
-        </ul>
-      </div>
-
-      <!-- Job 3 -->
-      <div class="job">
-        <div class="job-header">
-          <div>
-            <div class="job-title" data-lang="en">Head of IT</div>
-            <div class="job-title" data-lang="es">Jefe de TI</div>
-            <div class="job-company">Grupo México Real</div>
-          </div>
-          <div class="job-period" data-lang="en">Mar 2020 – May 2024</div>
-          <div class="job-period" data-lang="es">Mar 2020 – May 2024</div>
-        </div>
-        <ul data-lang="en">
-          <li>Supported 300+ users across 5 business sites</li>
-          <li>Eliminated 6 paper-based processes through digital workflow automation</li>
-          <li>Developed 2 internal mobile applications (Angular + Ionic) for Security and HR departments</li>
-          <li>Automated SQL backup system covering 3 databases with cloud failover; 1 successful recovery incident</li>
-          <li>Led team of 4 IT employees across infrastructure, support, and development</li>
-          <li>Managed full multi-site infrastructure: servers, switches, APs, DNS, DHCP, VPN</li>
-          <li>Built automated ticketing system (Forms + Power Automate) handling ~100 requests/month</li>
-          <li>Managed SQL databases (MariaDB, SQL Server Express) and built automated reporting pipelines</li>
-        </ul>
-        <ul data-lang="es">
-          <li>Soporte a más de 300 usuarios y 5 sitios de negocio</li>
-          <li>Eliminé 6 procesos en papel mediante automatización de flujos de trabajo digitales</li>
-          <li>Desarrollé 2 aplicaciones móviles internas (Angular + Ionic) para Seguridad y RRHH</li>
-          <li>Automaticé sistema de respaldo SQL para 3 bases de datos con failover en la nube; 1 recuperación exitosa</li>
-          <li>Lideré equipo de 4 empleados de TI en infraestructura, soporte y desarrollo</li>
-          <li>Gestioné infraestructura multi-sitio completa: servidores, switches, APs, DNS, DHCP, VPN</li>
-          <li>Construí sistema de ticketing automatizado (Forms + Power Automate) gestionando ~100 solicitudes/mes</li>
-          <li>Gestioné bases de datos SQL (MariaDB, SQL Server Express) y pipelines de reportes automatizados</li>
-        </ul>
+      <div class="summary-card">
+        <p class="lang-en">
+          I combine hands-on technical support with real operational context. I have built systems,
+          automated processes, migrated cloud environments, managed vendors, and kept hotel technology
+          running where downtime has direct revenue impact.
+        </p>
+        <p class="lang-es">
+          Combino soporte técnico práctico con contexto operativo real. He construido sistemas,
+          automatizado procesos, migrado entornos cloud, gestionado proveedores y mantenido tecnología
+          hotelera operando donde el tiempo de inactividad impacta directamente los ingresos.
+        </p>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section>
-      <div class="section-title" data-lang="en">Key Projects</div>
-      <div class="section-title" data-lang="es">Proyectos Clave</div>
-      <table class="projects-table" data-lang="en">
-        <thead>
-          <tr><th>Project</th><th>Impact</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Automated IT ticketing (Forms + Power Automate)</td><td>~50 tickets/month routed automatically; eliminated manual assignment</td></tr>
-          <tr><td>SQL automated backup system</td><td>3 databases with cloud failover; 1 successful recovery incident</td></tr>
-          <tr><td>Microsoft 365 tenant migration</td><td>100+ users migrated from Rackspace with zero data loss</td></tr>
-          <tr><td>Internal mobile apps (Angular/Ionic)</td><td>2 apps deployed to Security and HR departments</td></tr>
-          <tr><td>Active Directory domain build</td><td>Full AD + GPO environment built from scratch, multi-site</td></tr>
-          <tr><td>Investment research project (Claude Code)</td><td>International-market investment analysis pipeline built with Claude Code</td></tr>
-          <tr><td>Job search command center (forked)</td><td>Full job-search command center with custom skills, resume and websites</td></tr>
-        </tbody>
-      </table>
-      <table class="projects-table" data-lang="es">
-        <thead>
-          <tr><th>Proyecto</th><th>Impacto</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Ticketing automatizado (Forms + Power Automate)</td><td>~50 tickets/mes enrutados automáticamente; eliminó asignación manual</td></tr>
-          <tr><td>Sistema automatizado de respaldo SQL</td><td>3 bases de datos con failover en la nube; 1 recuperación exitosa</td></tr>
-          <tr><td>Migración de tenant a Microsoft 365</td><td>Más de 100 usuarios migrados desde Rackspace con cero pérdida de datos</td></tr>
-          <tr><td>Apps móviles internas (Angular/Ionic)</td><td>2 apps desplegadas en Seguridad y RRHH</td></tr>
-          <tr><td>Construcción de dominio Active Directory</td><td>Entorno AD + GPO completo desde cero, multi-sitio</td></tr>
-          <tr><td>Proyecto de inversión (Claude Code)</td><td>Pipeline de análisis de inversión en mercado internacional construido con Claude Code</td></tr>
-          <tr><td>Job search command center (fork)</td><td>Centro de búsqueda de empleo con skills personalizadas, CV y sitios web</td></tr>
-        </tbody>
-      </table>
+    <section class="section stats" aria-label="Career highlights">
+      <article>
+        <strong>6+</strong>
+        <span class="lang-en">Years in IT operations</span>
+        <span class="lang-es">Años en operaciones de TI</span>
+      </article>
+      <article>
+        <strong>300+</strong>
+        <span class="lang-en">Users supported</span>
+        <span class="lang-es">Usuarios soportados</span>
+      </article>
+      <article>
+        <strong>100+</strong>
+        <span class="lang-en">Microsoft 365 users migrated</span>
+        <span class="lang-es">Usuarios migrados a Microsoft 365</span>
+      </article>
+      <article>
+        <strong>95%+</strong>
+        <span class="lang-en">System availability maintained</span>
+        <span class="lang-es">Disponibilidad de sistemas mantenida</span>
+      </article>
     </section>
 
+    <section class="section dynamic-panel" aria-labelledby="dynamic-title">
+      <div>
+        <p class="section-kicker lang-en">Dynamic CV</p>
+        <p class="section-kicker lang-es">CV dinámico</p>
+        <h2 id="dynamic-title" class="lang-en">Tune the page to the role.</h2>
+        <h2 class="lang-es">Ajusta la página al rol.</h2>
+      </div>
+      <div class="dynamic-controls">
+        <div class="filter-group" aria-label="Role focus filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="support">Support</button>
+          <button class="filter-button" type="button" data-filter="systems">Systems</button>
+          <button class="filter-button" type="button" data-filter="developer">Developer</button>
+        </div>
+        <label class="skill-search">
+          <span class="lang-en">Search skills</span>
+          <span class="lang-es">Buscar habilidades</span>
+          <input type="search" data-skill-search placeholder="Microsoft 365, Angular, FortiGate">
+        </label>
+        <p class="match-summary" data-match-summary aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section two-column" id="experience">
+      <div class="section-heading">
+        <p class="section-kicker lang-en">Experience</p>
+        <p class="section-kicker lang-es">Experiencia</p>
+        <h2 class="lang-en">Recent roles</h2>
+        <h2 class="lang-es">Roles recientes</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="role" data-tags="support systems hospitality">
+          <div class="role-header">
+            <div>
+              <h3 class="lang-en">IT Systems Manager</h3>
+              <h3 class="lang-es">Gerente de Sistemas TI</h3>
+              <p>Numu Boutique Hotel (Tesseract Capital)</p>
+            </div>
+            <span>May 2025 - Mar 2026</span>
+          </div>
+          <ul class="lang-en">
+            <li>Managed the full IT stack for a 30-user property: Opera PMS, Micros Simphony, Avaya PBX, FortiGate, network infrastructure, CCTV, and access control.</li>
+            <li>Maintained 95%+ availability across PMS, POS, PBX, surveillance, and access systems.</li>
+            <li>Built an Active Directory domain from scratch with GPO policy framework, runbooks, and operational documentation.</li>
+            <li>Resolved approximately 150 support tickets per month and coordinated 10 vendor relationships with associated SLAs.</li>
+          </ul>
+          <ul class="lang-es">
+            <li>Gestioné el stack completo de TI para una propiedad de 30 usuarios: Opera PMS, Micros Simphony, Avaya PBX, FortiGate, red, CCTV y control de acceso.</li>
+            <li>Mantuve más de 95% de disponibilidad en PMS, POS, PBX, videovigilancia y sistemas de acceso.</li>
+            <li>Construí un dominio de Active Directory desde cero con políticas GPO, runbooks y documentación operativa.</li>
+            <li>Resolví aproximadamente 150 tickets de soporte al mes y coordiné 10 relaciones con proveedores y SLAs.</li>
+          </ul>
+        </article>
+
+        <article class="role" data-tags="support systems cloud hospitality">
+          <div class="role-header">
+            <div>
+              <h3 class="lang-en">Head of IT</h3>
+              <h3 class="lang-es">Jefe de TI</h3>
+              <p>Levain &amp; Co</p>
+            </div>
+            <span>Jun 2024 - May 2025</span>
+          </div>
+          <ul class="lang-en">
+            <li>Migrated 100+ users from Rackspace to Microsoft 365 with zero data loss across Exchange Online, SharePoint, Teams, and Entra ID.</li>
+            <li>Built SharePoint sites for 5 departments and 6 business sites.</li>
+            <li>Designed improvement proposals for company systems and processes, including maintenance planning across hotel properties.</li>
+            <li>Managed hospitality technology, network infrastructure, and vendor support for daily operations.</li>
+          </ul>
+          <ul class="lang-es">
+            <li>Migré más de 100 usuarios de Rackspace a Microsoft 365 sin pérdida de datos en Exchange Online, SharePoint, Teams y Entra ID.</li>
+            <li>Construí sitios de SharePoint para 5 departamentos y 6 sitios de negocio.</li>
+            <li>Diseñé propuestas de mejora para sistemas y procesos, incluyendo planes de mantenimiento para propiedades hoteleras.</li>
+            <li>Gestioné tecnología hotelera, infraestructura de red y soporte de proveedores para la operación diaria.</li>
+          </ul>
+        </article>
+
+        <article class="role" data-tags="support systems developer automation">
+          <div class="role-header">
+            <div>
+              <h3 class="lang-en">Head of IT</h3>
+              <h3 class="lang-es">Jefe de TI</h3>
+              <p>Grupo México Real</p>
+            </div>
+            <span>Mar 2020 - May 2024</span>
+          </div>
+          <ul class="lang-en">
+            <li>Supported 300+ users across 5 business sites and led a 4-person IT team across infrastructure, support, and development.</li>
+            <li>Eliminated 6 paper-based processes through digital workflow automation.</li>
+            <li>Developed 2 internal mobile applications with Angular and Ionic for Security and HR departments.</li>
+            <li>Automated SQL backups for 3 databases with cloud failover and supported a successful recovery incident.</li>
+          </ul>
+          <ul class="lang-es">
+            <li>Soporté a más de 300 usuarios en 5 sitios de negocio y lideré un equipo de 4 personas en infraestructura, soporte y desarrollo.</li>
+            <li>Eliminé 6 procesos en papel mediante automatización de flujos digitales.</li>
+            <li>Desarrollé 2 aplicaciones móviles internas con Angular e Ionic para Seguridad y Recursos Humanos.</li>
+            <li>Automaticé respaldos SQL para 3 bases de datos con failover en la nube y soporté una recuperación exitosa.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="section-kicker lang-en">Selected projects</p>
+        <p class="section-kicker lang-es">Proyectos seleccionados</p>
+        <h2 class="lang-en">Automation, migrations, and internal tools</h2>
+        <h2 class="lang-es">Automatización, migraciones y herramientas internas</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-tags="support automation">
+          <h3 class="lang-en">Automated IT ticketing</h3>
+          <h3 class="lang-es">Ticketing de TI automatizado</h3>
+          <p class="lang-en">Built with Microsoft Forms and Power Automate to route about 100 requests per month and remove manual follow-up.</p>
+          <p class="lang-es">Construido con Microsoft Forms y Power Automate para enrutar cerca de 100 solicitudes al mes y eliminar seguimiento manual.</p>
+        </article>
+        <article class="project-card" data-tags="systems cloud support">
+          <h3 class="lang-en">Microsoft 365 migration</h3>
+          <h3 class="lang-es">Migración a Microsoft 365</h3>
+          <p class="lang-en">Migrated 100+ users from Rackspace to Exchange Online, SharePoint, Teams, and Entra ID with zero data loss.</p>
+          <p class="lang-es">Migré más de 100 usuarios desde Rackspace a Exchange Online, SharePoint, Teams y Entra ID sin pérdida de datos.</p>
+        </article>
+        <article class="project-card" data-tags="systems automation">
+          <h3 class="lang-en">SQL backup automation</h3>
+          <h3 class="lang-es">Automatización de respaldos SQL</h3>
+          <p class="lang-en">Implemented automated backups for 3 databases with cloud failover and one verified recovery event.</p>
+          <p class="lang-es">Implementé respaldos automatizados para 3 bases de datos con failover en la nube y una recuperación verificada.</p>
+        </article>
+        <article class="project-card" data-tags="developer automation">
+          <h3 class="lang-en">Internal mobile apps</h3>
+          <h3 class="lang-es">Apps móviles internas</h3>
+          <p class="lang-en">Delivered 2 Angular and Ionic applications for Security and HR workflows.</p>
+          <p class="lang-es">Entregué 2 aplicaciones con Angular e Ionic para flujos de Seguridad y Recursos Humanos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section">
+      <div class="section-heading">
+        <p class="section-kicker lang-en">Technical stack</p>
+        <p class="section-kicker lang-es">Stack técnico</p>
+        <h2 class="lang-en">Systems, support, and development skills</h2>
+        <h2 class="lang-es">Habilidades de sistemas, soporte y desarrollo</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article data-skill-card data-tags="systems cloud support">
+          <h3 class="lang-en">Cloud &amp; Identity</h3>
+          <h3 class="lang-es">Nube e Identidad</h3>
+          <p>Microsoft 365, Entra ID, Exchange Online, SharePoint, Teams, OneDrive</p>
+        </article>
+        <article data-skill-card data-tags="systems support">
+          <h3 class="lang-en">Infrastructure</h3>
+          <h3 class="lang-es">Infraestructura</h3>
+          <p>Active Directory, GPO, DNS, DHCP, Windows Server, Linux</p>
+        </article>
+        <article data-skill-card data-tags="systems support">
+          <h3 class="lang-en">Networks</h3>
+          <h3 class="lang-es">Redes</h3>
+          <p>Cisco, Aruba, FortiGate, Nomadix, VPN, VLAN</p>
+        </article>
+        <article data-skill-card data-tags="support systems hospitality">
+          <h3 class="lang-en">Hospitality Tech</h3>
+          <h3 class="lang-es">Tecnología Hotelera</h3>
+          <p>Opera PMS, Micros Simphony Cloud, Avaya, Grandstream, Assa Abloy, Sonos</p>
+        </article>
+        <article data-skill-card data-tags="developer">
+          <h3 class="lang-en">Development</h3>
+          <h3 class="lang-es">Desarrollo</h3>
+          <p>Angular, Ionic, JavaScript, TypeScript, Laravel, Bootstrap, SQL</p>
+        </article>
+        <article data-skill-card data-tags="support automation systems">
+          <h3 class="lang-en">Automation &amp; Support</h3>
+          <h3 class="lang-es">Automatización y Soporte</h3>
+          <p>Power Automate, ServiceNow, Bash scripting, root cause analysis, vendor coordination</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section resume-details">
+      <article>
+        <p class="section-kicker lang-en">Education</p>
+        <p class="section-kicker lang-es">Educación</p>
+        <h2>Ing. en Sistemas y Desarrollo de Software</h2>
+        <p>Instituto Tecnológico Sanmiguelense de Estudios Superiores</p>
+        <span class="lang-en">Aug 2014 - Sep 2018</span>
+        <span class="lang-es">Ago 2014 - Sep 2018</span>
+        <p class="lang-en">Specialization in Web Development and Hybrid Systems.</p>
+        <p class="lang-es">Especialización en Desarrollo Web y Sistemas Híbridos.</p>
+      </article>
+
+      <article>
+        <p class="section-kicker lang-en">Languages</p>
+        <p class="section-kicker lang-es">Idiomas</p>
+        <h2 class="lang-en">Spanish native, English C1</h2>
+        <h2 class="lang-es">Español nativo, Inglés C1</h2>
+        <p class="lang-en">Professional and technical communication in both languages.</p>
+        <p class="lang-es">Comunicación profesional y técnica en ambos idiomas.</p>
+      </article>
+    </section>
+
+    <section class="section ats-section" id="ats" aria-labelledby="ats-title">
+      <p class="section-kicker">ATS Resume</p>
+      <h2 id="ats-title">Plain-text compatible resume</h2>
+      <p>
+        This section keeps the core resume in simple HTML headings, paragraphs, and lists for applicant
+        tracking systems, browser readers, and print/PDF export.
+      </p>
+
+      <div class="ats-content">
+        <h3>Ernesto Lozano Gonzalez</h3>
+        <p>IT Support Specialist | Systems Administrator | Technical Support Engineer | Infrastructure | Hospitality Technology</p>
+        <p>San Miguel de Allende, Guanajuato, Mexico | ernesto.lozanog95@gmail.com | +52 415 149 3013 | linkedin.com/in/ernesto-lozano-gonzalez | github.com/NetoLozano</p>
+
+        <h3>Professional Summary</h3>
+        <p>IT professional with 6+ years managing technical support, systems administration, infrastructure, automation, Microsoft 365, Active Directory, networking, and hospitality technology in multi-site and 24/7 business environments. Experience supporting 300+ users, migrating 100+ users to Microsoft 365, resolving high-volume support tickets, coordinating vendors, and maintaining 95%+ system availability.</p>
+
+        <h3>Core Skills</h3>
+        <p>Technical Support, Helpdesk, L1 Support, L2 Support, Root Cause Analysis, Incident Resolution, Vendor Coordination, Microsoft 365, Entra ID, Exchange Online, SharePoint, Teams, OneDrive, Active Directory, GPO, DNS, DHCP, Windows Server, Linux, Cisco, Aruba, FortiGate, VPN, VLAN, Opera PMS, Micros Simphony Cloud, Avaya, Grandstream, VoIP, Dahua, Hikvision, Axis, MariaDB, PostgreSQL, SQL Server Express, Power Automate, ServiceNow, Bash, Angular, Ionic, JavaScript, TypeScript, Laravel, Bootstrap.</p>
+
+        <h3>Experience</h3>
+        <p><strong>IT Systems Manager, Numu Boutique Hotel (Tesseract Capital), May 2025 - Mar 2026.</strong> Managed Opera PMS, Micros Simphony, Avaya PBX, FortiGate, network infrastructure, CCTV, access control, Active Directory, GPO, support operations, vendor relationships, and IT documentation for a 30-user hotel property. Maintained 95%+ availability and resolved approximately 150 tickets per month.</p>
+        <p><strong>Head of IT, Levain &amp; Co, Jun 2024 - May 2025.</strong> Migrated 100+ users from Rackspace to Microsoft 365 with zero data loss. Built SharePoint sites for 5 departments and 6 business sites. Managed hospitality technology, network infrastructure, vendor support, and maintenance planning.</p>
+        <p><strong>Head of IT, Grupo México Real, Mar 2020 - May 2024.</strong> Supported 300+ users across 5 business sites. Led a 4-person IT team. Automated 6 paper-based processes. Built internal Angular and Ionic applications for Security and HR. Automated SQL backups for 3 databases with cloud failover and supported a successful recovery incident.</p>
+
+        <h3>Education</h3>
+        <p>Ingeniería en Sistemas y Desarrollo de Software, Instituto Tecnológico Sanmiguelense de Estudios Superiores, Aug 2014 - Sep 2018. Specialization in Web Development and Hybrid Systems.</p>
+
+        <h3>Languages</h3>
+        <p>Spanish native. English C1 advanced professional and technical proficiency.</p>
+      </div>
+    </section>
   </main>
 
-  <!-- ── Sidebar ── -->
-  <aside class="sidebar">
+  <footer class="site-footer">
+    <p class="lang-en">Available for technical support, IT analyst, systems administration, and Angular junior roles.</p>
+    <p class="lang-es">Disponible para roles de soporte técnico, analista de TI, administración de sistemas y Angular junior.</p>
+    <a href="#top" class="back-to-top lang-en">Back to top</a>
+    <a href="#top" class="back-to-top lang-es">Volver arriba</a>
+  </footer>
 
-    <!-- Download -->
-    <section>
-      <div class="section-title" data-lang="en">Download CV</div>
-      <div class="section-title" data-lang="es">Descargar CV</div>
-      <div class="download-links">
-        <a class="dl-btn" href="cv-ernesto-lozano-en-2026-05-04.pdf" download>📄 CV — English (PDF)</a>
-        <a class="dl-btn" href="cv-ernesto-lozano-es-2026-05-04.pdf" download>📄 CV — Español (PDF)</a>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section>
-      <div class="section-title" data-lang="en">Skills</div>
-      <div class="section-title" data-lang="es">Habilidades</div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">L2 Application Support</div>
-        <div class="skill-group-label" data-lang="es">Soporte L2 de Aplicaciones</div>
-        <div class="skill-tags">
-          <span class="tag" data-lang="en">Escalation handling</span><span class="tag" data-lang="es">Gestión de escalaciones</span>
-          <span class="tag" data-lang="en">Root cause analysis</span><span class="tag" data-lang="es">Análisis de causa raíz</span>
-          <span class="tag" data-lang="en">Vendor coordination</span><span class="tag" data-lang="es">Coordinación con proveedores</span>
-          <span class="tag" data-lang="en">Incident resolution</span><span class="tag" data-lang="es">Resolución de incidentes</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Coding &amp; Debugging</div>
-        <div class="skill-group-label" data-lang="es">Programación y Depuración</div>
-        <div class="skill-tags">
-          <span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">VS Code Debugger</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Web Frameworks</div>
-        <div class="skill-group-label" data-lang="es">Frameworks Web</div>
-        <div class="skill-tags">
-          <span class="tag">Laravel</span><span class="tag">Angular</span><span class="tag">Angular Material</span><span class="tag">Ionic</span><span class="tag">Bootstrap</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Cloud &amp; Identity</div>
-        <div class="skill-group-label" data-lang="es">Nube e Identidad</div>
-        <div class="skill-tags">
-          <span class="tag">Microsoft 365</span><span class="tag">Entra ID</span><span class="tag">Exchange Online</span><span class="tag">SharePoint</span><span class="tag">Teams</span><span class="tag">OneDrive</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Infrastructure</div>
-        <div class="skill-group-label" data-lang="es">Infraestructura</div>
-        <div class="skill-tags">
-          <span class="tag">Active Directory</span><span class="tag">GPO</span><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">Windows Server</span><span class="tag">Linux</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Network</div>
-        <div class="skill-group-label" data-lang="es">Redes</div>
-        <div class="skill-tags">
-          <span class="tag">Cisco</span><span class="tag">Aruba</span><span class="tag">FortiGate</span><span class="tag">Nomadix</span><span class="tag">VPN</span><span class="tag">VLAN</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Hospitality Tech</div>
-        <div class="skill-group-label" data-lang="es">Tecnología Hotelera</div>
-        <div class="skill-tags">
-          <span class="tag">Opera PMS</span><span class="tag">Micros Simphony</span><span class="tag">Assa Abloy</span><span class="tag">Nomadix</span><span class="tag">Sonos</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">PBX &amp; VoIP</div>
-        <div class="skill-group-label" data-lang="es">PBX y VoIP</div>
-        <div class="skill-tags">
-          <span class="tag">Avaya</span><span class="tag">Grandstream</span><span class="tag">VoIP</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Security &amp; CCTV</div>
-        <div class="skill-group-label" data-lang="es">Seguridad y CCTV</div>
-        <div class="skill-tags">
-          <span class="tag">Dahua</span><span class="tag">Hikvision</span><span class="tag">Axis</span><span class="tag">Assa Abloy</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Databases</div>
-        <div class="skill-group-label" data-lang="es">Bases de Datos</div>
-        <div class="skill-tags">
-          <span class="tag">MariaDB</span><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Automation</div>
-        <div class="skill-group-label" data-lang="es">Automatización</div>
-        <div class="skill-tags">
-          <span class="tag">Power Automate</span><span class="tag">Bash scripting</span><span class="tag">ServiceNow</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">Hardware</div>
-        <div class="skill-group-label" data-lang="es">Hardware</div>
-        <div class="skill-tags">
-          <span class="tag">HP</span><span class="tag">Lenovo</span><span class="tag">Brother</span><span class="tag">Sharp</span><span class="tag">Cisco</span><span class="tag">Aruba</span><span class="tag">Oracle</span><span class="tag">Grandstream</span><span class="tag">Fortinet</span>
-        </div>
-      </div>
-
-      <div class="skill-group">
-        <div class="skill-group-label" data-lang="en">AI</div>
-        <div class="skill-group-label" data-lang="es">IA</div>
-        <div class="skill-tags">
-          <span class="tag">Claude Code</span><span class="tag">Claude Sonnet</span><span class="tag">Claude Design</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education -->
-    <section>
-      <div class="section-title" data-lang="en">Education</div>
-      <div class="section-title" data-lang="es">Educación</div>
-      <div class="edu-degree">Ing. en Sistemas y Desarrollo de Software</div>
-      <div class="edu-school">Instituto Tecnológico Sanmiguelense de Estudios Superiores</div>
-      <div class="edu-period">2014 – 2018</div>
-      <div class="edu-note" data-lang="en">Specialization in Web Development and Hybrid Systems</div>
-      <div class="edu-note" data-lang="es">Especialización en Desarrollo Web y Sistemas Híbridos</div>
-    </section>
-
-    <!-- Languages -->
-    <section>
-      <div class="section-title" data-lang="en">Languages</div>
-      <div class="section-title" data-lang="es">Idiomas</div>
-      <div class="lang-item">
-        <span data-lang="en">Spanish</span><span data-lang="es">Español</span>
-        <span class="lang-level" data-lang="en">Native</span>
-        <span class="lang-level" data-lang="es">Nativo</span>
-      </div>
-      <div class="lang-item">
-        <span data-lang="en">English</span><span data-lang="es">Ingles</span>
-        <span class="lang-level" data-lang="en">C1 — Advanced</span>
-        <span class="lang-level" data-lang="es">C1 - Avanzado</span>
-      </div>
-    </section>
-
-  </aside>
-</div>
-
-<script>
-  function setLang(lang) {
-    document.body.className = lang === 'es' ? 'lang-es' : '';
-    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    document.getElementById('btn-es').classList.toggle('active', lang === 'es');
-    document.documentElement.lang = lang;
-  }
-
-  // Detect browser language on load
-  const preferred = navigator.language.startsWith('es') ? 'es' : 'en';
-  setLang(preferred);
-</script>
-
-<script src="https://kit.fontawesome.com/fb114a52a0.js" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

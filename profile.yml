@@ -1,0 +1,130 @@
+# Career-Ops Profile Configuration
+# Copy this file to config/profile.yml and fill in your details.
+# This is the single source of truth for your personal data across all modes.
+
+candidate:
+  full_name: "Ernesto Lozano Gonzalez"
+  preferred_name: "Ernesto Lozano"
+  email: "ernesto.lozanog95@gmail.com"
+  phone: "+52-415-1493013"
+  location: "San Miguel de Allende, GTO"
+  linkedin: "linkedin.com/in/ernesto-lozano-gonzalez"
+  portfolio_url: "https://netolozano.github.io/"
+  github: "github.com/NetoLozano/"
+  #twitter: "https://x.com/janesmith"
+  # (Optional) Canva resume design ID for visual CV generation via /career-ops pdf.
+  # Find it in your Canva design URL: https://www.canva.com/design/DAxxxxxxx/...
+  # The ID starts with "D" and is 11 characters long.
+  # canva_resume_design_id: "DAxxxxxxxxx"
+
+target_roles:
+  # Your North Star roles — what you're optimizing for
+  primary:
+    - "Technical Support Engineer"
+    - "Technical Support Specialist"
+    - "Helpdesk Support Specialist"
+    - "IT Support"
+    - "Soporte Tecnico"
+    - "Analista de TI"
+    - "IT Analyst"
+    - "Angular Developer"
+    - "Angular Junior"
+    - "Frontend Developer Angular"
+    - "Data Entry"
+    - "Data Entry Specialist"
+    - "Data Entry Clerk"
+
+  # Archetypes help the evaluation system score fit
+  archetypes:
+    - name: "Technical Support Engineer"
+      level: "Senior/Staff"
+      fit: "primary"        # primary = dream role, secondary = good fit, adjacent = stretch
+    - name: "Technical Support Specialist"
+      level: "Mid-Senior"
+      fit: "secondary"
+    - name: "Helpdesk Support Specialist"
+      level: "Mid-Senior"
+      fit: "adjacent"
+    - name: "IT Support"
+      level: "Mid-Senior"
+      fit: "adjacent"
+    - name: "Soporte Tecnico"
+      level: "Mid-Senior"
+      fit: "adjacent"
+    - name: "Analista de TI"
+      level: "Mid-Senior"
+      fit: "secondary"
+    - name: "IT Analyst"
+      level: "Mid-Senior"
+      fit: "adjacent"
+    - name: "Angular Developer (Jr/Entry)"
+      level: "Junior/Entry"
+      fit: "secondary"
+    - name: "Data Entry Specialist"
+      level: "Entry/Mid"
+      fit: "adjacent"
+
+narrative:
+  # Your professional headline (1 line)
+  headline: "IT Professional · Technical Support N1/N2 · Systems Adminstrator"
+  # Your exit story — what makes you unique
+  exit_story: "What makes me unique is the combination of deep technical hands-on experience and real operational context. I've built systems, automated processes, and managed infrastructure — but always inside live business environments where downtime has a direct cost. Specifically in hospitality, I've worked with Opera PMS, Micros Simphony Cloud, and Avaya PBX, which is a niche most IT professionals haven't touched. I don't just fix problems — I understand the business impact behind them. And being bilingual adds a layer of communication that matters in cross-functional and international environments."
+  # Your top 3-5 superpowers
+  superpowers:
+    - "Innovation"
+    - "Analysis and Problem Solving"
+    - "Automatazing and optimizing processes"
+  # Proof points — projects, articles, case studies with measurable impact
+  # Optional: dashboard/demo URL with credentials
+  # dashboard:
+  #   url: "https://janesmith.dev/demo"
+  #   password: "demo-2026"
+
+compensation:
+  usd:
+    hourly:
+      target: "$15-$30/hr"
+      minimum: "$15/hr"
+    monthly:
+      target: "$1,300-$1,500/mo"
+      minimum: "$1,300/mo"
+    annual:
+      target: "$20,000-$30,000/yr"
+      minimum: "$20,000/yr"
+  mxn:
+    monthly:
+      target: "$22,000-$26,000 MXN/mo"
+      minimum: "$22,000 MXN/mo"
+    annual:
+      target: "$250,000+ MXN/yr"
+      minimum: "$250,000 MXN/yr"
+  note: "Identify currency first. USD table for international/remote; MXN table for Mexico-based companies."
+
+location:
+  country: "Mexico"
+  city: "San Miguel de Allende, GTO"
+  timezone: "UTC-6"
+  visa_status: "No sponsorship needed for Mexico. Open to international onsite IF company sponsors work visa."
+  commutable_areas: "Querétaro and Guanajuato state (Celaya, Irapuato, León, Guanajuato city, Dolores Hidalgo, Juventino Rosas, Apaseo El Grande, San José Iturbide, San Miguel de Allende)"
+
+  # Policy (2026-05-15 update):
+  # 1. ONSITE / HYBRID inside Guanajuato or Querétaro → OK at regular target comp ($20-30K USD/yr or $22-26K MXN/mo)
+  # 2. ONSITE / HYBRID in any OTHER Mexican city (CDMX, Guadalajara, Puebla, Monterrey, etc.)
+  #    → only acceptable if salary >= $1,500-2,000 USD NET / month
+  #    → comp scales upward with distance from San Miguel de Allende (farther = higher floor)
+  # 3. REMOTE from any Mexican city → OK at regular target comp (no premium required)
+  # 4. OUTSIDE MEXICO + ONSITE/HYBRID
+  #    → only if company explicitly sponsors work visa
+  #    → if no visa sponsorship → SKIP (or convert to remote if company allows)
+  # 5. OUTSIDE MEXICO + REMOTE → OK at regular target comp
+  # 6. Canada specifically → open to relocate (onsite, hybrid, or remote all OK)
+  # 7. RELOCATION COMP RULE (onsite/hybrid outside Guanajuato): the accepted minimum salary
+  #    must cover rent. Research the city's real average rent + the market salary for the role,
+  #    then accepted_min = market_salary + rent. Fallback if no rent data: sueldo + (sueldo * 0.30).
+  #    Does NOT apply to remote roles. See modes/_profile.md "Relocation Comp Rule" for details.
+  onsite_availability: |
+    Inside Guanajuato or Querétaro: any arrangement (onsite/hybrid/remote) at regular comp.
+    Other Mexican cities (CDMX, Guadalajara, Monterrey, Puebla, etc.): remote OK at regular comp;
+    onsite/hybrid only if comp covers (market salary + real rent of that city) — research both.
+    International: remote OK; onsite/hybrid only if visa sponsorship is provided.
+    Canada: open to relocate (onsite/hybrid/remote all OK).
